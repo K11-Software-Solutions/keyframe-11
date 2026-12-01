@@ -13,8 +13,6 @@
 
 > Proposed version 0.1.0 (draft) · December 2026 · Kavita Jadhav, [K11 Software Solutions LLC](https://k11softwaresolutions.com)
 
-<p align="center"><img src="assets/keyframe-framework.svg" alt="Keyframe 11: eleven workplace wellbeing dimensions, individual development and organizational responsibility, supported by responsible AI." width="800"></p>
-
 ## Applications poster
 
 <p align="center">
