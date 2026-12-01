@@ -15,6 +15,12 @@
 
 <p align="center"><img src="assets/keyframe-framework.svg" alt="Keyframe 11: eleven workplace wellbeing dimensions, individual development and organizational responsibility, supported by responsible AI." width="800"></p>
 
+## Applications poster
+
+<p align="center">
+  <a href="assets/keyframe-11-applications.png"><img src="assets/keyframe-11-applications.png" width="760" alt="Keyframe 11 applications poster showing workplace wellbeing dimensions, reflective practices for individuals, organizational development, and safeguards."></a>
+</p>
+
 ## Overview
 
 Workplace wellbeing is not merely the absence of stress or the ability to maintain productivity. It involves the conditions in which people work, their physical and psychological safety, their opportunities to develop, the relationships they build, and their ability to exercise meaningful choices throughout their professional lives.
@@ -147,12 +153,6 @@ The research framework is the first deliverable; the following modules are a pro
 | Organization Improvement Studio | Worker-informed action plans, separated from personal records | K01–K11 |
 
 A first prototype should work without an external AI service or account. AI features should be opt-in, and organizational tooling should be developed only after privacy and worker-governance safeguards are reviewed.
-
-## Applications poster
-
-<p align="center">
-  <a href="assets/keyframe-11-applications.png"><img src="assets/keyframe-11-applications.png" width="760" alt="Keyframe 11 applications poster showing workplace wellbeing dimensions, reflective practices for individuals, organizational development, and safeguards."></a>
-</p>
 
 ## Research foundations
 
