@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/keyframe-11-research-banner.png" width="640" alt="Keyframe 11. Workplace wellbeing and professional development. A research framework for people, organizations, and AI. K11 Software Solutions LLC. Framework CC BY 4.0.">
+</p>
+
 # Keyframe 11: Eleven Dimensions of Workplace Wellbeing
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
