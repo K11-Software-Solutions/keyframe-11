@@ -148,6 +148,12 @@ The research framework is the first deliverable; the following modules are a pro
 
 A first prototype should work without an external AI service or account. AI features should be opt-in, and organizational tooling should be developed only after privacy and worker-governance safeguards are reviewed.
 
+## Applications poster
+
+<p align="center">
+  <a href="assets/keyframe-11-applications.png"><img src="assets/keyframe-11-applications.png" width="760" alt="Keyframe 11 applications poster showing workplace wellbeing dimensions, reflective practices for individuals, organizational development, and safeguards."></a>
+</p>
+
 ## Research foundations
 
 Keyframe 11 is an independent proposed synthesis. The mapping below identifies relevant established sources, not proof that the eleven-dimension structure is validated or that the sources endorse it. No existing questionnaire items or proprietary scoring methods are reproduced.
