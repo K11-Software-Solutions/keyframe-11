@@ -4,6 +4,7 @@
 
 # Keyframe 11: Eleven Dimensions of Workplace Wellbeing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733847.svg)](https://doi.org/10.5281/zenodo.24733847)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Status: Conceptual draft](https://img.shields.io/badge/status-conceptual%20draft-blue)
 
@@ -211,11 +212,11 @@ Keyframe 11 and Kognometry 11 share a formative, non-labeling philosophy. The AI
 
 ## Citing Keyframe 11
 
-Proposed citation for the initial draft (update after publication):
+Suggested citation for the archived v0.1.0 conceptual draft.
 
-> Jadhav, K. (2026). *Keyframe 11: Eleven Dimensions of Workplace Wellbeing* (Draft version 0.1.0). K11 Software Solutions LLC.
+> Jadhav, K. (2026). *Keyframe 11: Eleven Dimensions of Workplace Wellbeing* (Draft version 0.1.0). K11 Software Solutions LLC. [https://doi.org/10.5281/zenodo.24733847](https://doi.org/10.5281/zenodo.24733847)
 
-See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for draft citation and archiving metadata. No DOI has been assigned. Add the actual DOI and release date after archiving.
+See [CITATION.cff](CITATION.cff) for citation metadata and [.zenodo.json](.zenodo.json) for archive metadata.
 
 ## License
 
