@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Keyframe 11, please cite this conceptual framework."
+title: "Keyframe 11: Eleven Dimensions of Workplace Wellbeing"
+version: "0.1.0"
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Jadhav
+    given-names: Kavita
+    affiliation: K11 Software Solutions LLC
+repository-code: "https://github.com/K11-Software-Solutions/keyframe-11"
+url: "https://k11softwaresolutions.com"
+abstract: "A conceptual framework for workplace wellbeing, professional development, organizational improvement and evaluation of responsible AI support. Not a validated assessment instrument."
+keywords:
+  - workplace wellbeing
+  - professional development
+  - worker voice
+  - psychological safety
+  - responsible AI

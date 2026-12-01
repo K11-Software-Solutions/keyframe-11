@@ -1,0 +1,14 @@
+{
+  "title": "Keyframe 11: Eleven Dimensions of Workplace Wellbeing",
+  "version": "0.1.0",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "<p>Keyframe 11 is a proposed framework for AI-supported workplace wellbeing and professional development. Eleven dimensions connect individual reflection, organizational improvement, and the evaluation of workplace wellbeing AI. Personal agency, worker voice, privacy, and structural responsibility are foundational. The conceptual draft includes example activities, AI evaluation scenarios, responsible-use requirements, a product roadmap, and a validation plan.</p><p>Conceptual draft; not a validated assessment instrument, diagnostic tool, employment assessment, or implemented platform.</p>",
+  "creators": [{"name": "Jadhav, Kavita", "affiliation": "K11 Software Solutions LLC"}],
+  "license": "cc-by-4.0",
+  "keywords": ["workplace wellbeing", "professional development", "psychological safety", "personal agency", "worker voice", "responsible AI", "AI evaluation", "K11"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/K11-Software-Solutions/kognometry-11", "relation": "references", "scheme": "url"},
+    {"identifier": "https://github.com/K11-Software-Solutions/k11-ai-quality-framework", "relation": "references", "scheme": "url"}
+  ]
+}
